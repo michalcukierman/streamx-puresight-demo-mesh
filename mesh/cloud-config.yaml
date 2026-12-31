@@ -1,5 +1,5 @@
 ---
-generation: 6
+generation: 7
 global: {}
 clusters:
   ca-east-bhs-edge:
@@ -33,5 +33,5 @@ clusters:
     enabled: true
     overlay: {}
   ca-east-bhs-processing:
-    enabled: true
+    enabled: false
     overlay: {}
