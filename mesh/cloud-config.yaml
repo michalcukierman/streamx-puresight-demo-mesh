@@ -1,9 +1,9 @@
 ---
-generation: 10
+generation: 11
 global: {}
 clusters:
   ca-east-bhs-edge:
-    enabled: false
+    enabled: true
     overlay: {}
   eu-central-waw-edge:
     enabled: false
@@ -27,7 +27,7 @@ clusters:
     enabled: false
     overlay: {}
   eu-west-gra-edge:
-    enabled: true
+    enabled: false
     overlay: {}
   eu-west-gra-processing:
     enabled: true
